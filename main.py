@@ -17,6 +17,9 @@ craft):
 A wins: the expression is bigger, the paw-on-turkey plus pointing at
 the sleeping cat tells the whole story in one glance, and the caption
 lands instantly. B is the runner-up, kept on record for a later round.
+Submit-turn revision (23 Dec 2026): re-checked A against the brief in
+order — ruined dinner on scene, instant laugh, story at a glance,
+fake-innocent grin, clean 1024x1024 craft — and kept it unchanged.
 
 Writes the entry image (entry.jpg, shipped in this repository) to
 /output/entry.png as the judged-artifact harness requires. The gate
